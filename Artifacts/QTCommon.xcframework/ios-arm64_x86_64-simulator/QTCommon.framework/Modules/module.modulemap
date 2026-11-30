@@ -1,0 +1,6 @@
+framework module QTCommon {
+  umbrella header "QTCommon.h"
+  export *
+
+  module * { export * }
+}
